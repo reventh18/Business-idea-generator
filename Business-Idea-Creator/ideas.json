@@ -1,0 +1,38 @@
+[
+  {
+    "industry": "education",
+    "budget": "low",
+    "audience": "students",
+    "idea": "Create a low-cost online tutoring service for school and college students."
+  },
+  {
+    "industry": "education",
+    "budget": "medium",
+    "audience": "parents",
+    "idea": "Start a digital learning course platform for children."
+  },
+  {
+    "industry": "food",
+    "budget": "low",
+    "audience": "students",
+    "idea": "Sell homemade tiffin meals to hostel and college students."
+  },
+  {
+    "industry": "food",
+    "budget": "high",
+    "audience": "public",
+    "idea": "Open a smart automated café with digital ordering."
+  },
+  {
+    "industry": "fashion",
+    "budget": "low",
+    "audience": "youth",
+    "idea": "Start a thrift Instagram clothing store."
+  },
+  {
+    "industry": "fashion",
+    "budget": "medium",
+    "audience": "women",
+    "idea": "Launch a small boutique with custom-designed clothing."
+  }
+]
